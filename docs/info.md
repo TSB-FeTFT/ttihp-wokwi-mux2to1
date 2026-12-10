@@ -1,20 +1,18 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+This combinational 2-to-1 multiplexer selects one of two digital inputs. It uses one NOT gate, two AND gates, and one OR gate. When S is low, Y follows I0. When S is high, Y follows I1. The circuit is adapted from Juan Sebastian Moya-Baquero's ICM 2026 Lab 2 Wokwi example.
 
 ## How to test
 
-Explain how to use your project
+| Tiny Tapeout pin | Signal |
+| --- | --- |
+| ui_in[0] | I0 |
+| ui_in[1] | I1 |
+| ui_in[2] | S |
+| uo_out[0] | Y |
+
+Try all eight combinations of I0, I1, and S. With S held low, change I0 and verify that Y follows it regardless of I1. With S held high, change I1 and verify that Y follows it regardless of I0. No clock or external reset is required.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Use three switches for I0, I1, and S, and an LED with a current-limiting resistor to observe Y.
