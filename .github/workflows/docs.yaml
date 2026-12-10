@@ -18,4 +18,4 @@ jobs:
       - name: Build docs
         uses: TinyTapeout/tt-gds-action/docs@ttihp27a
         with:
-          pdk: ihp-sg13cmos5l # or ihp-sg13g2, the same as in gds.yaml
+          pdk: ihp-sg13g2 # keep in sync with gds.yaml
